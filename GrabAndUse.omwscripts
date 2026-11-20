@@ -1,0 +1,8 @@
+MENU: scripts/GrabAndUse/utils/multiCheckbox.lua
+MENU: scripts/GrabAndUse/utils/textSet.lua
+
+MENU: scripts/GrabAndUse/settingsMenu.lua
+GLOBAL: scripts/GrabAndUse/settingsGlobal.lua
+
+GLOBAL: scripts/GrabAndUse/global.lua
+PLAYER: scripts/GrabAndUse/player.lua

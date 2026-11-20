@@ -1,0 +1,18 @@
+page_name: Grab & Use
+page_desc: Equip or consume items when picking them up.
+
+settings_groupName: Settings
+disabled: Disabled
+shift: Shift
+ctrl: Ctrl
+alt: Alt
+oneItemModifierKey_name: One-Item Modifier Key
+oneItemModifierKey_desc: Hold this key to use one item from a stack.
+fullStackModifierKey_name: Full-Stack Modifier Key
+fullStackModifierKey_desc: Hold this key to use the whole stack.
+requireBothModifiers_name: Require Both Modifier Keys
+requireBothModifiers_desc: Require the one-item modifier as well as the full-stack modifier to use a full stack.
+allowedItemTypes_name: Allowed Item Types
+blacklistedItems_name: Blacklisted Item IDs
+blacklistedItems_desc: These items will be ignored by the mod.
+ignoreMwscriptItems_name: Ignore Items with Scripts
