@@ -2,7 +2,7 @@
 
 Immediately equip or consume the item when picking it up.
 
-1. Pick up item while holding Shift
+1. Pick up an item while holding Shift
 2. Item gets equipped or consumed
 3. ???
 4. Profit
