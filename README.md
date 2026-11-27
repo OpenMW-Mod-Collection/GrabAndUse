@@ -9,6 +9,12 @@ Immediately equip or consume the item when picking it up.
 
 It's that simple.
 
+<div align="center">
+
+<img src="media/a-new-hand-touches-the-beacon.gif" alt="funi.gif">
+
+</div>
+
 ## Compatibility
 
 Compatible with:
