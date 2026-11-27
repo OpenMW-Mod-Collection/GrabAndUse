@@ -6,12 +6,11 @@ disabled: Disabled
 shift: Shift
 ctrl: Ctrl
 alt: Alt
-oneItemModifierKey_name: One-Item Modifier Key
-oneItemModifierKey_desc: Hold this key to use one item from a stack.
-fullStackModifierKey_name: Full-Stack Modifier Key
-fullStackModifierKey_desc: Hold this key to use the whole stack.
-requireBothModifiers_name: Require Both Modifier Keys
-requireBothModifiers_desc: Require the one-item modifier as well as the full-stack modifier to use a full stack.
+modifierKey_name: Modifier Key
+modifierKey_desc: |
+  Hold this key to use the item when picking it up.
+
+  If the item stack has multiple items, only 1 item will be used.
 allowedItemTypes_name: Allowed Item Types
 blacklistedItems_name: Blacklisted Item IDs
 blacklistedItems_desc: These items will be ignored by the mod.

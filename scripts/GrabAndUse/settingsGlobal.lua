@@ -10,33 +10,15 @@ I.Settings.registerGroup {
     permanentStorage = true,
     settings = {
         {
-            key = "oneItemModifierKey",
-            name = "oneItemModifierKey_name",
-            description = "oneItemModifierKey_desc",
+            key = "modifierKey",
+            name = "modifierKey_name",
+            description = "modifierKey_desc",
             renderer = "select",
             default = "shift",
             argument = {
                 l10n = "GrabAndUse",
                 items = { "disabled", "shift", "ctrl", "alt" },
             },
-        },
-        {
-            key = "fullStackModifierKey",
-            name = "fullStackModifierKey_name",
-            description = "fullStackModifierKey_desc",
-            renderer = "select",
-            default = "disabled",
-            argument = {
-                l10n = "GrabAndUse",
-                items = { "disabled", "shift", "ctrl", "alt" },
-            },
-        },
-        {
-            key = "requireBothModifiers",
-            name = "requireBothModifiers_name",
-            description = "requireBothModifiers_desc",
-            renderer = "checkbox",
-            default = false,
         },
         {
             key = "allowedItemTypes",
@@ -52,7 +34,7 @@ I.Settings.registerGroup {
                 Light = true,
                 Lockpick = true,
                 Probe = true,
-                Repair = false,
+                Repair = true,
                 Apparatus = false,
                 Miscellaneous = true,
             },
