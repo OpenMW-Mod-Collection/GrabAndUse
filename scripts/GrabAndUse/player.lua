@@ -5,11 +5,14 @@ local core = require("openmw.core")
 local input = require("openmw.input")
 local self = require("openmw.self")
 local storage = require("openmw.storage")
+local I = require("openmw.interfaces")
 
 local settingsCache = require("scripts.GrabAndUse.utils.settingsCache")
 
 local section = storage.globalSection("SettingsGrabAndUse")
 local settings = settingsCache.new(section, async)
+local compatMode = (I.AnimatedPickup or I.PickupAnimPlayer) ~= nil
+local compatDelay = 0.25
 
 local MODIFIERS = {
     shift = function()
@@ -27,20 +30,25 @@ local MODIFIERS = {
 }
 local inv = self.type.inventory(self)
 
+local function findItem(recordId)
+    local item = inv:find(recordId)
+    if item then
+        core.sendGlobalEvent("UseItem", { object = item, actor = self })
+    end
+end
+
 local function onItemPickedUp(data)
     if not MODIFIERS[settings.modifierKey]() then
         return
     end
 
-    local item = inv:find(data.recordId)
-    if not item then
-        return
+    if compatMode then
+        async:newUnsavableSimulationTimer(compatDelay, function()
+            findItem(data.recordId)
+        end)
+    else
+        findItem(data.recordId)
     end
-
-    core.sendGlobalEvent(
-        "UseItem",
-        { object = item, actor = self, force = true }
-    )
 end
 
 return {

@@ -20,7 +20,7 @@ It's that simple.
 Compatible with:
 
 - [Interactions Animated](https://www.nexusmods.com/morrowind/mods/59117)
-- [Consuming Animated](https://www.nexusmods.com/morrowind/mods/59069), but it's a little janky
+- [Consuming Animated](https://www.nexusmods.com/morrowind/mods/59069)
 - [Animated Pickup and Shop Around](https://www.nexusmods.com/morrowind/mods/54585)
 - [Sun's Dusk](https://www.nexusmods.com/morrowind/mods/57526)
 
